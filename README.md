@@ -63,4 +63,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/abhimanyu-x/Leetcode/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0643-maximum-average-subarray-i](https://github.com/abhimanyu-x/Leetcode/tree/main/0643-maximum-average-subarray-i/) | Easy |
+## Sliding Window
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0643-maximum-average-subarray-i](https://github.com/abhimanyu-x/Leetcode/tree/main/0643-maximum-average-subarray-i/) | Easy |
 <!---LeetCode Topics End-->
