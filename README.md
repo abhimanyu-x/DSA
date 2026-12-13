@@ -135,10 +135,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2161-partition-array-according-to-given-pivot](https://github.com/abhimanyu-x/Leetcode/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
+| [2181-merge-nodes-in-between-zeros](https://github.com/abhimanyu-x/Leetcode/tree/main/2181-merge-nodes-in-between-zeros/) | Medium |
 | [3498-reverse-degree-of-a-string](https://github.com/abhimanyu-x/Leetcode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2181-merge-nodes-in-between-zeros](https://github.com/abhimanyu-x/Leetcode/tree/main/2181-merge-nodes-in-between-zeros/) | Medium |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/abhimanyu-x/Leetcode/tree/main/2807-insert-greatest-common-divisors-in-linked-list/) | Medium |
 ## Number Theory
 | Problem Name | Difficulty |
