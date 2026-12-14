@@ -60,11 +60,13 @@
 | ------- | ------- |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/abhimanyu-x/Leetcode/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/abhimanyu-x/Leetcode/tree/main/1038-binary-search-tree-to-greater-sum-tree/) | Medium |
+| [2265-count-nodes-equal-to-average-of-subtree](https://github.com/abhimanyu-x/Leetcode/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/abhimanyu-x/Leetcode/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/abhimanyu-x/Leetcode/tree/main/1038-binary-search-tree-to-greater-sum-tree/) | Medium |
+| [2265-count-nodes-equal-to-average-of-subtree](https://github.com/abhimanyu-x/Leetcode/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -80,6 +82,7 @@
 | ------- | ------- |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/abhimanyu-x/Leetcode/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/abhimanyu-x/Leetcode/tree/main/1038-binary-search-tree-to-greater-sum-tree/) | Medium |
+| [2265-count-nodes-equal-to-average-of-subtree](https://github.com/abhimanyu-x/Leetcode/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
