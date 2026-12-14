@@ -59,10 +59,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/abhimanyu-x/Leetcode/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
+| [1038-binary-search-tree-to-greater-sum-tree](https://github.com/abhimanyu-x/Leetcode/tree/main/1038-binary-search-tree-to-greater-sum-tree/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/abhimanyu-x/Leetcode/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
+| [1038-binary-search-tree-to-greater-sum-tree](https://github.com/abhimanyu-x/Leetcode/tree/main/1038-binary-search-tree-to-greater-sum-tree/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -71,11 +73,13 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/abhimanyu-x/Leetcode/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
+| [1038-binary-search-tree-to-greater-sum-tree](https://github.com/abhimanyu-x/Leetcode/tree/main/1038-binary-search-tree-to-greater-sum-tree/) | Medium |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/abhimanyu-x/Leetcode/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/abhimanyu-x/Leetcode/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
+| [1038-binary-search-tree-to-greater-sum-tree](https://github.com/abhimanyu-x/Leetcode/tree/main/1038-binary-search-tree-to-greater-sum-tree/) | Medium |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
