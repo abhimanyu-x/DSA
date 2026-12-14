@@ -99,6 +99,7 @@
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/abhimanyu-x/Leetcode/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/abhimanyu-x/Leetcode/tree/main/3512-minimum-operations-to-make-array-sum-divisible-by-k/) | Easy |
 | [3701-compute-alternating-sum](https://github.com/abhimanyu-x/Leetcode/tree/main/3701-compute-alternating-sum/) | Easy |
+| [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/abhimanyu-x/Leetcode/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -146,6 +147,7 @@
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/abhimanyu-x/Leetcode/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/abhimanyu-x/Leetcode/tree/main/3512-minimum-operations-to-make-array-sum-divisible-by-k/) | Easy |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/abhimanyu-x/Leetcode/tree/main/3658-gcd-of-odd-and-even-sums/) | Easy |
+| [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/abhimanyu-x/Leetcode/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3945-digit-frequency-score](https://github.com/abhimanyu-x/Leetcode/tree/main/3945-digit-frequency-score/) | Easy |
 ## Enumeration
 | Problem Name | Difficulty |
