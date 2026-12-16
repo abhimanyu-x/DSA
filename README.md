@@ -47,6 +47,7 @@
 | [1684-count-the-number-of-consistent-strings](https://github.com/abhimanyu-x/Leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [2367-number-of-arithmetic-triplets](https://github.com/abhimanyu-x/Leetcode/tree/main/2367-number-of-arithmetic-triplets/) | Easy |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/abhimanyu-x/Leetcode/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i/) | Medium |
+| [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/abhimanyu-x/Leetcode/tree/main/2610-convert-an-array-into-a-2d-array-with-conditions/) | Medium |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/abhimanyu-x/Leetcode/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
 | [3731-find-missing-elements](https://github.com/abhimanyu-x/Leetcode/tree/main/3731-find-missing-elements/) | Easy |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/abhimanyu-x/Leetcode/tree/main/3760-maximum-substrings-with-distinct-start/) | Medium |
@@ -114,6 +115,7 @@
 | [2367-number-of-arithmetic-triplets](https://github.com/abhimanyu-x/Leetcode/tree/main/2367-number-of-arithmetic-triplets/) | Easy |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/abhimanyu-x/Leetcode/tree/main/2433-find-the-original-array-of-prefix-xor/) | Medium |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/abhimanyu-x/Leetcode/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i/) | Medium |
+| [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/abhimanyu-x/Leetcode/tree/main/2610-convert-an-array-into-a-2d-array-with-conditions/) | Medium |
 | [2942-find-words-containing-character](https://github.com/abhimanyu-x/Leetcode/tree/main/2942-find-words-containing-character/) | Easy |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/abhimanyu-x/Leetcode/tree/main/3190-find-minimum-operations-to-make-all-elements-divisible-by-three/) | Easy |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/abhimanyu-x/Leetcode/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
