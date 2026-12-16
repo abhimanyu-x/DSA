@@ -102,6 +102,7 @@
 | [1128-number-of-equivalent-domino-pairs](https://github.com/abhimanyu-x/Leetcode/tree/main/1128-number-of-equivalent-domino-pairs/) | Easy |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/abhimanyu-x/Leetcode/tree/main/1160-find-words-that-can-be-formed-by-characters/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/abhimanyu-x/Leetcode/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
+| [1561-maximum-number-of-coins-you-can-get](https://github.com/abhimanyu-x/Leetcode/tree/main/1561-maximum-number-of-coins-you-can-get/) | Medium |
 | [1636-sort-array-by-increasing-frequency](https://github.com/abhimanyu-x/Leetcode/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/abhimanyu-x/Leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/abhimanyu-x/Leetcode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
@@ -125,6 +126,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1382-balance-a-binary-search-tree](https://github.com/abhimanyu-x/Leetcode/tree/main/1382-balance-a-binary-search-tree/) | Medium |
+| [1561-maximum-number-of-coins-you-can-get](https://github.com/abhimanyu-x/Leetcode/tree/main/1561-maximum-number-of-coins-you-can-get/) | Medium |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/abhimanyu-x/Leetcode/tree/main/1689-partitioning-into-minimum-number-of-deci-binary-numbers/) | Medium |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/abhimanyu-x/Leetcode/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/abhimanyu-x/Leetcode/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i/) | Medium |
@@ -132,6 +134,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0869-reordered-power-of-2](https://github.com/abhimanyu-x/Leetcode/tree/main/0869-reordered-power-of-2/) | Medium |
+| [1561-maximum-number-of-coins-you-can-get](https://github.com/abhimanyu-x/Leetcode/tree/main/1561-maximum-number-of-coins-you-can-get/) | Medium |
 | [1636-sort-array-by-increasing-frequency](https://github.com/abhimanyu-x/Leetcode/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/abhimanyu-x/Leetcode/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/abhimanyu-x/Leetcode/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i/) | Medium |
@@ -163,6 +166,7 @@
 | ------- | ------- |
 | [0869-reordered-power-of-2](https://github.com/abhimanyu-x/Leetcode/tree/main/0869-reordered-power-of-2/) | Medium |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/abhimanyu-x/Leetcode/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
+| [1561-maximum-number-of-coins-you-can-get](https://github.com/abhimanyu-x/Leetcode/tree/main/1561-maximum-number-of-coins-you-can-get/) | Medium |
 | [2396-strictly-palindromic-number](https://github.com/abhimanyu-x/Leetcode/tree/main/2396-strictly-palindromic-number/) | Medium |
 | [2413-smallest-even-multiple](https://github.com/abhimanyu-x/Leetcode/tree/main/2413-smallest-even-multiple/) | Easy |
 | [2469-convert-the-temperature](https://github.com/abhimanyu-x/Leetcode/tree/main/2469-convert-the-temperature/) | Easy |
@@ -216,4 +220,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/abhimanyu-x/Leetcode/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
+## Game Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1561-maximum-number-of-coins-you-can-get](https://github.com/abhimanyu-x/Leetcode/tree/main/1561-maximum-number-of-coins-you-can-get/) | Medium |
 <!---LeetCode Topics End-->
