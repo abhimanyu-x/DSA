@@ -107,6 +107,7 @@
 | ------- | ------- |
 | [0643-maximum-average-subarray-i](https://github.com/abhimanyu-x/Leetcode/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0697-degree-of-an-array](https://github.com/abhimanyu-x/Leetcode/tree/main/0697-degree-of-an-array/) | Easy |
+| [0877-stone-game](https://github.com/abhimanyu-x/Leetcode/tree/main/0877-stone-game/) | Medium |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/abhimanyu-x/Leetcode/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 | [1089-duplicate-zeros](https://github.com/abhimanyu-x/Leetcode/tree/main/1089-duplicate-zeros/) | Easy |
 | [1128-number-of-equivalent-domino-pairs](https://github.com/abhimanyu-x/Leetcode/tree/main/1128-number-of-equivalent-domino-pairs/) | Easy |
@@ -185,6 +186,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0869-reordered-power-of-2](https://github.com/abhimanyu-x/Leetcode/tree/main/0869-reordered-power-of-2/) | Medium |
+| [0877-stone-game](https://github.com/abhimanyu-x/Leetcode/tree/main/0877-stone-game/) | Medium |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/abhimanyu-x/Leetcode/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/abhimanyu-x/Leetcode/tree/main/1561-maximum-number-of-coins-you-can-get/) | Medium |
 | [2396-strictly-palindromic-number](https://github.com/abhimanyu-x/Leetcode/tree/main/2396-strictly-palindromic-number/) | Medium |
@@ -248,6 +250,7 @@
 ## Game Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0877-stone-game](https://github.com/abhimanyu-x/Leetcode/tree/main/0877-stone-game/) | Medium |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/abhimanyu-x/Leetcode/tree/main/1561-maximum-number-of-coins-you-can-get/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
@@ -265,4 +268,16 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1791-find-center-of-star-graph](https://github.com/abhimanyu-x/Leetcode/tree/main/1791-find-center-of-star-graph/) | Easy |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0877-stone-game](https://github.com/abhimanyu-x/Leetcode/tree/main/0877-stone-game/) | Medium |
+## Minimax
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0877-stone-game](https://github.com/abhimanyu-x/Leetcode/tree/main/0877-stone-game/) | Medium |
+## Zero-Sum Game
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0877-stone-game](https://github.com/abhimanyu-x/Leetcode/tree/main/0877-stone-game/) | Medium |
 <!---LeetCode Topics End-->
