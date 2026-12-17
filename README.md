@@ -59,6 +59,7 @@
 | ------- | ------- |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/abhimanyu-x/Leetcode/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [1089-duplicate-zeros](https://github.com/abhimanyu-x/Leetcode/tree/main/1089-duplicate-zeros/) | Easy |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/abhimanyu-x/Leetcode/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 | [2161-partition-array-according-to-given-pivot](https://github.com/abhimanyu-x/Leetcode/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 | [2367-number-of-arithmetic-triplets](https://github.com/abhimanyu-x/Leetcode/tree/main/2367-number-of-arithmetic-triplets/) | Easy |
 | [2396-strictly-palindromic-number](https://github.com/abhimanyu-x/Leetcode/tree/main/2396-strictly-palindromic-number/) | Medium |
@@ -229,6 +230,7 @@
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/abhimanyu-x/Leetcode/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 | [2181-merge-nodes-in-between-zeros](https://github.com/abhimanyu-x/Leetcode/tree/main/2181-merge-nodes-in-between-zeros/) | Medium |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/abhimanyu-x/Leetcode/tree/main/2807-insert-greatest-common-divisors-in-linked-list/) | Medium |
 ## Number Theory
@@ -267,6 +269,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/abhimanyu-x/Leetcode/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/abhimanyu-x/Leetcode/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
