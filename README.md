@@ -198,6 +198,7 @@
 | [2396-strictly-palindromic-number](https://github.com/abhimanyu-x/Leetcode/tree/main/2396-strictly-palindromic-number/) | Medium |
 | [2413-smallest-even-multiple](https://github.com/abhimanyu-x/Leetcode/tree/main/2413-smallest-even-multiple/) | Easy |
 | [2469-convert-the-temperature](https://github.com/abhimanyu-x/Leetcode/tree/main/2469-convert-the-temperature/) | Easy |
+| [2485-find-the-pivot-integer](https://github.com/abhimanyu-x/Leetcode/tree/main/2485-find-the-pivot-integer/) | Easy |
 | [2652-sum-multiples](https://github.com/abhimanyu-x/Leetcode/tree/main/2652-sum-multiples/) | Easy |
 | [2769-find-the-maximum-achievable-number](https://github.com/abhimanyu-x/Leetcode/tree/main/2769-find-the-maximum-achievable-number/) | Easy |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/abhimanyu-x/Leetcode/tree/main/2807-insert-greatest-common-divisors-in-linked-list/) | Medium |
@@ -290,4 +291,5 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/abhimanyu-x/Leetcode/tree/main/1588-sum-of-all-odd-length-subarrays/) | Easy |
+| [2485-find-the-pivot-integer](https://github.com/abhimanyu-x/Leetcode/tree/main/2485-find-the-pivot-integer/) | Easy |
 <!---LeetCode Topics End-->
