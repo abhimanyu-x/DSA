@@ -52,6 +52,7 @@
 | [2367-number-of-arithmetic-triplets](https://github.com/abhimanyu-x/Leetcode/tree/main/2367-number-of-arithmetic-triplets/) | Easy |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/abhimanyu-x/Leetcode/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i/) | Medium |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/abhimanyu-x/Leetcode/tree/main/2610-convert-an-array-into-a-2d-array-with-conditions/) | Medium |
+| [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/abhimanyu-x/Leetcode/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [2965-find-missing-and-repeated-values](https://github.com/abhimanyu-x/Leetcode/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/abhimanyu-x/Leetcode/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
 | [3731-find-missing-elements](https://github.com/abhimanyu-x/Leetcode/tree/main/3731-find-missing-elements/) | Easy |
@@ -134,6 +135,7 @@
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/abhimanyu-x/Leetcode/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i/) | Medium |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/abhimanyu-x/Leetcode/tree/main/2610-convert-an-array-into-a-2d-array-with-conditions/) | Medium |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/abhimanyu-x/Leetcode/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
+| [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/abhimanyu-x/Leetcode/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [2942-find-words-containing-character](https://github.com/abhimanyu-x/Leetcode/tree/main/2942-find-words-containing-character/) | Easy |
 | [2965-find-missing-and-repeated-values](https://github.com/abhimanyu-x/Leetcode/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 | [2974-minimum-number-game](https://github.com/abhimanyu-x/Leetcode/tree/main/2974-minimum-number-game/) | Easy |
@@ -325,4 +327,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2965-find-missing-and-repeated-values](https://github.com/abhimanyu-x/Leetcode/tree/main/2965-find-missing-and-repeated-values/) | Easy |
+## Binary Indexed Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/abhimanyu-x/Leetcode/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
+## Segment Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/abhimanyu-x/Leetcode/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 <!---LeetCode Topics End-->
