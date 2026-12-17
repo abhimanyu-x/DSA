@@ -45,6 +45,7 @@
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/abhimanyu-x/Leetcode/tree/main/1160-find-words-that-can-be-formed-by-characters/) | Easy |
 | [1636-sort-array-by-increasing-frequency](https://github.com/abhimanyu-x/Leetcode/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/abhimanyu-x/Leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
+| [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/abhimanyu-x/Leetcode/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
 | [2367-number-of-arithmetic-triplets](https://github.com/abhimanyu-x/Leetcode/tree/main/2367-number-of-arithmetic-triplets/) | Easy |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/abhimanyu-x/Leetcode/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i/) | Medium |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/abhimanyu-x/Leetcode/tree/main/2610-convert-an-array-into-a-2d-array-with-conditions/) | Medium |
@@ -114,6 +115,7 @@
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/abhimanyu-x/Leetcode/tree/main/1561-maximum-number-of-coins-you-can-get/) | Medium |
 | [1636-sort-array-by-increasing-frequency](https://github.com/abhimanyu-x/Leetcode/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/abhimanyu-x/Leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
+| [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/abhimanyu-x/Leetcode/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/abhimanyu-x/Leetcode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/abhimanyu-x/Leetcode/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/abhimanyu-x/Leetcode/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
@@ -177,6 +179,7 @@
 | [1128-number-of-equivalent-domino-pairs](https://github.com/abhimanyu-x/Leetcode/tree/main/1128-number-of-equivalent-domino-pairs/) | Easy |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/abhimanyu-x/Leetcode/tree/main/1160-find-words-that-can-be-formed-by-characters/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/abhimanyu-x/Leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
+| [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/abhimanyu-x/Leetcode/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
