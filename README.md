@@ -140,6 +140,7 @@
 | [3731-find-missing-elements](https://github.com/abhimanyu-x/Leetcode/tree/main/3731-find-missing-elements/) | Easy |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/abhimanyu-x/Leetcode/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3875-construct-uniform-parity-array-i](https://github.com/abhimanyu-x/Leetcode/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
+| [4020-elevator-requests-i](https://github.com/abhimanyu-x/Leetcode/tree/main/4020-elevator-requests-i/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -231,6 +232,7 @@
 | [3498-reverse-degree-of-a-string](https://github.com/abhimanyu-x/Leetcode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3701-compute-alternating-sum](https://github.com/abhimanyu-x/Leetcode/tree/main/3701-compute-alternating-sum/) | Easy |
 | [3894-traffic-signal-color](https://github.com/abhimanyu-x/Leetcode/tree/main/3894-traffic-signal-color/) | Easy |
+| [4020-elevator-requests-i](https://github.com/abhimanyu-x/Leetcode/tree/main/4020-elevator-requests-i/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
