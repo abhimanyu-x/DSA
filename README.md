@@ -46,6 +46,7 @@
 | [1630-arithmetic-subarrays](https://github.com/abhimanyu-x/Leetcode/tree/main/1630-arithmetic-subarrays/) | Medium |
 | [1636-sort-array-by-increasing-frequency](https://github.com/abhimanyu-x/Leetcode/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/abhimanyu-x/Leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
+| [1935-maximum-number-of-words-you-can-type](https://github.com/abhimanyu-x/Leetcode/tree/main/1935-maximum-number-of-words-you-can-type/) | Easy |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/abhimanyu-x/Leetcode/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
 | [2367-number-of-arithmetic-triplets](https://github.com/abhimanyu-x/Leetcode/tree/main/2367-number-of-arithmetic-triplets/) | Easy |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/abhimanyu-x/Leetcode/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i/) | Medium |
@@ -176,6 +177,7 @@
 | [1684-count-the-number-of-consistent-strings](https://github.com/abhimanyu-x/Leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/abhimanyu-x/Leetcode/tree/main/1689-partitioning-into-minimum-number-of-deci-binary-numbers/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/abhimanyu-x/Leetcode/tree/main/1844-replace-all-digits-with-characters/) | Easy |
+| [1935-maximum-number-of-words-you-can-type](https://github.com/abhimanyu-x/Leetcode/tree/main/1935-maximum-number-of-words-you-can-type/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/abhimanyu-x/Leetcode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/abhimanyu-x/Leetcode/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
 | [2315-count-asterisks](https://github.com/abhimanyu-x/Leetcode/tree/main/2315-count-asterisks/) | Easy |
