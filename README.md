@@ -120,6 +120,7 @@
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/abhimanyu-x/Leetcode/tree/main/1160-find-words-that-can-be-formed-by-characters/) | Easy |
 | [1266-minimum-time-visiting-all-points](https://github.com/abhimanyu-x/Leetcode/tree/main/1266-minimum-time-visiting-all-points/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/abhimanyu-x/Leetcode/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/abhimanyu-x/Leetcode/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/abhimanyu-x/Leetcode/tree/main/1561-maximum-number-of-coins-you-can-get/) | Medium |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/abhimanyu-x/Leetcode/tree/main/1588-sum-of-all-odd-length-subarrays/) | Easy |
 | [1630-arithmetic-subarrays](https://github.com/abhimanyu-x/Leetcode/tree/main/1630-arithmetic-subarrays/) | Medium |
@@ -300,12 +301,14 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/abhimanyu-x/Leetcode/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/abhimanyu-x/Leetcode/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/abhimanyu-x/Leetcode/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 | [3174-clear-digits](https://github.com/abhimanyu-x/Leetcode/tree/main/3174-clear-digits/) | Easy |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/abhimanyu-x/Leetcode/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/abhimanyu-x/Leetcode/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
