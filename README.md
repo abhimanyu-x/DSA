@@ -197,6 +197,7 @@
 | [3110-score-of-a-string](https://github.com/abhimanyu-x/Leetcode/tree/main/3110-score-of-a-string/) | Easy |
 | [3174-clear-digits](https://github.com/abhimanyu-x/Leetcode/tree/main/3174-clear-digits/) | Easy |
 | [3280-convert-date-to-binary](https://github.com/abhimanyu-x/Leetcode/tree/main/3280-convert-date-to-binary/) | Easy |
+| [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/abhimanyu-x/Leetcode/tree/main/3461-check-if-digits-are-equal-in-string-after-operations-i/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/abhimanyu-x/Leetcode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/abhimanyu-x/Leetcode/tree/main/3760-maximum-substrings-with-distinct-start/) | Medium |
 | [3894-traffic-signal-color](https://github.com/abhimanyu-x/Leetcode/tree/main/3894-traffic-signal-color/) | Easy |
@@ -234,6 +235,7 @@
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/abhimanyu-x/Leetcode/tree/main/3190-find-minimum-operations-to-make-all-elements-divisible-by-three/) | Easy |
 | [3280-convert-date-to-binary](https://github.com/abhimanyu-x/Leetcode/tree/main/3280-convert-date-to-binary/) | Easy |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/abhimanyu-x/Leetcode/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
+| [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/abhimanyu-x/Leetcode/tree/main/3461-check-if-digits-are-equal-in-string-after-operations-i/) | Easy |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/abhimanyu-x/Leetcode/tree/main/3512-minimum-operations-to-make-array-sum-divisible-by-k/) | Easy |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/abhimanyu-x/Leetcode/tree/main/3658-gcd-of-odd-and-even-sums/) | Easy |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/abhimanyu-x/Leetcode/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
@@ -253,6 +255,7 @@
 | [2181-merge-nodes-in-between-zeros](https://github.com/abhimanyu-x/Leetcode/tree/main/2181-merge-nodes-in-between-zeros/) | Medium |
 | [2974-minimum-number-game](https://github.com/abhimanyu-x/Leetcode/tree/main/2974-minimum-number-game/) | Easy |
 | [3174-clear-digits](https://github.com/abhimanyu-x/Leetcode/tree/main/3174-clear-digits/) | Easy |
+| [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/abhimanyu-x/Leetcode/tree/main/3461-check-if-digits-are-equal-in-string-after-operations-i/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/abhimanyu-x/Leetcode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3701-compute-alternating-sum](https://github.com/abhimanyu-x/Leetcode/tree/main/3701-compute-alternating-sum/) | Easy |
 | [3894-traffic-signal-color](https://github.com/abhimanyu-x/Leetcode/tree/main/3894-traffic-signal-color/) | Easy |
@@ -270,6 +273,7 @@
 | ------- | ------- |
 | [2413-smallest-even-multiple](https://github.com/abhimanyu-x/Leetcode/tree/main/2413-smallest-even-multiple/) | Easy |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/abhimanyu-x/Leetcode/tree/main/2807-insert-greatest-common-divisors-in-linked-list/) | Medium |
+| [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/abhimanyu-x/Leetcode/tree/main/3461-check-if-digits-are-equal-in-string-after-operations-i/) | Easy |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/abhimanyu-x/Leetcode/tree/main/3658-gcd-of-odd-and-even-sums/) | Easy |
 ## Brainteaser
 | Problem Name | Difficulty |
@@ -347,4 +351,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1266-minimum-time-visiting-all-points](https://github.com/abhimanyu-x/Leetcode/tree/main/1266-minimum-time-visiting-all-points/) | Easy |
+## Combinatorics
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/abhimanyu-x/Leetcode/tree/main/3461-check-if-digits-are-equal-in-string-after-operations-i/) | Easy |
 <!---LeetCode Topics End-->
