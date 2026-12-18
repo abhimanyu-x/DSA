@@ -125,6 +125,7 @@
 | [1630-arithmetic-subarrays](https://github.com/abhimanyu-x/Leetcode/tree/main/1630-arithmetic-subarrays/) | Medium |
 | [1636-sort-array-by-increasing-frequency](https://github.com/abhimanyu-x/Leetcode/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/abhimanyu-x/Leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
+| [1732-find-the-highest-altitude](https://github.com/abhimanyu-x/Leetcode/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/abhimanyu-x/Leetcode/tree/main/1827-minimum-operations-to-make-the-array-increasing/) | Easy |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/abhimanyu-x/Leetcode/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/abhimanyu-x/Leetcode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
@@ -324,6 +325,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/abhimanyu-x/Leetcode/tree/main/1588-sum-of-all-odd-length-subarrays/) | Easy |
+| [1732-find-the-highest-altitude](https://github.com/abhimanyu-x/Leetcode/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [2485-find-the-pivot-integer](https://github.com/abhimanyu-x/Leetcode/tree/main/2485-find-the-pivot-integer/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
