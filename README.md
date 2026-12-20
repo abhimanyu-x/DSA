@@ -137,6 +137,7 @@
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/abhimanyu-x/Leetcode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/abhimanyu-x/Leetcode/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/abhimanyu-x/Leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/abhimanyu-x/Leetcode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/abhimanyu-x/Leetcode/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
 | [2161-partition-array-according-to-given-pivot](https://github.com/abhimanyu-x/Leetcode/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 | [2367-number-of-arithmetic-triplets](https://github.com/abhimanyu-x/Leetcode/tree/main/2367-number-of-arithmetic-triplets/) | Easy |
@@ -325,6 +326,7 @@
 | ------- | ------- |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/abhimanyu-x/Leetcode/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/abhimanyu-x/Leetcode/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/abhimanyu-x/Leetcode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/abhimanyu-x/Leetcode/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 | [3174-clear-digits](https://github.com/abhimanyu-x/Leetcode/tree/main/3174-clear-digits/) | Easy |
 ## Monotonic Stack
@@ -332,6 +334,7 @@
 | ------- | ------- |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/abhimanyu-x/Leetcode/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/abhimanyu-x/Leetcode/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/abhimanyu-x/Leetcode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
