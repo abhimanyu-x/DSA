@@ -58,6 +58,7 @@
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/abhimanyu-x/Leetcode/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [2965-find-missing-and-repeated-values](https://github.com/abhimanyu-x/Leetcode/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/abhimanyu-x/Leetcode/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/abhimanyu-x/Leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3731-find-missing-elements](https://github.com/abhimanyu-x/Leetcode/tree/main/3731-find-missing-elements/) | Easy |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/abhimanyu-x/Leetcode/tree/main/3760-maximum-substrings-with-distinct-start/) | Medium |
 | [3945-digit-frequency-score](https://github.com/abhimanyu-x/Leetcode/tree/main/3945-digit-frequency-score/) | Easy |
@@ -176,6 +177,7 @@
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/abhimanyu-x/Leetcode/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/abhimanyu-x/Leetcode/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i/) | Medium |
 | [2864-maximum-odd-binary-number](https://github.com/abhimanyu-x/Leetcode/tree/main/2864-maximum-odd-binary-number/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/abhimanyu-x/Leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -188,6 +190,7 @@
 | [2785-sort-vowels-in-a-string](https://github.com/abhimanyu-x/Leetcode/tree/main/2785-sort-vowels-in-a-string/) | Medium |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/abhimanyu-x/Leetcode/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 | [2974-minimum-number-game](https://github.com/abhimanyu-x/Leetcode/tree/main/2974-minimum-number-game/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/abhimanyu-x/Leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3731-find-missing-elements](https://github.com/abhimanyu-x/Leetcode/tree/main/3731-find-missing-elements/) | Easy |
 ## String
 | Problem Name | Difficulty |
@@ -215,6 +218,7 @@
 | [3340-check-balanced-string](https://github.com/abhimanyu-x/Leetcode/tree/main/3340-check-balanced-string/) | Easy |
 | [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/abhimanyu-x/Leetcode/tree/main/3461-check-if-digits-are-equal-in-string-after-operations-i/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/abhimanyu-x/Leetcode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/abhimanyu-x/Leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/abhimanyu-x/Leetcode/tree/main/3760-maximum-substrings-with-distinct-start/) | Medium |
 | [3894-traffic-signal-color](https://github.com/abhimanyu-x/Leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Counting
@@ -229,6 +233,7 @@
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/abhimanyu-x/Leetcode/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/abhimanyu-x/Leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/abhimanyu-x/Leetcode/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/abhimanyu-x/Leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
