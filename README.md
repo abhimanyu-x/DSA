@@ -147,6 +147,7 @@
 | [2367-number-of-arithmetic-triplets](https://github.com/abhimanyu-x/Leetcode/tree/main/2367-number-of-arithmetic-triplets/) | Easy |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/abhimanyu-x/Leetcode/tree/main/2433-find-the-original-array-of-prefix-xor/) | Medium |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/abhimanyu-x/Leetcode/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
+| [2500-delete-greatest-value-in-each-row](https://github.com/abhimanyu-x/Leetcode/tree/main/2500-delete-greatest-value-in-each-row/) | Easy |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/abhimanyu-x/Leetcode/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i/) | Medium |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/abhimanyu-x/Leetcode/tree/main/2610-convert-an-array-into-a-2d-array-with-conditions/) | Medium |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/abhimanyu-x/Leetcode/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
@@ -189,6 +190,7 @@
 | [1630-arithmetic-subarrays](https://github.com/abhimanyu-x/Leetcode/tree/main/1630-arithmetic-subarrays/) | Medium |
 | [1636-sort-array-by-increasing-frequency](https://github.com/abhimanyu-x/Leetcode/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/abhimanyu-x/Leetcode/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
+| [2500-delete-greatest-value-in-each-row](https://github.com/abhimanyu-x/Leetcode/tree/main/2500-delete-greatest-value-in-each-row/) | Easy |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/abhimanyu-x/Leetcode/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i/) | Medium |
 | [2785-sort-vowels-in-a-string](https://github.com/abhimanyu-x/Leetcode/tree/main/2785-sort-vowels-in-a-string/) | Medium |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/abhimanyu-x/Leetcode/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
@@ -292,6 +294,7 @@
 | [2161-partition-array-according-to-given-pivot](https://github.com/abhimanyu-x/Leetcode/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 | [2169-count-operations-to-obtain-zero](https://github.com/abhimanyu-x/Leetcode/tree/main/2169-count-operations-to-obtain-zero/) | Easy |
 | [2181-merge-nodes-in-between-zeros](https://github.com/abhimanyu-x/Leetcode/tree/main/2181-merge-nodes-in-between-zeros/) | Medium |
+| [2500-delete-greatest-value-in-each-row](https://github.com/abhimanyu-x/Leetcode/tree/main/2500-delete-greatest-value-in-each-row/) | Easy |
 | [2974-minimum-number-game](https://github.com/abhimanyu-x/Leetcode/tree/main/2974-minimum-number-game/) | Easy |
 | [3174-clear-digits](https://github.com/abhimanyu-x/Leetcode/tree/main/3174-clear-digits/) | Easy |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/abhimanyu-x/Leetcode/tree/main/3304-find-the-k-th-character-in-string-game-i/) | Easy |
@@ -344,6 +347,7 @@
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2500-delete-greatest-value-in-each-row](https://github.com/abhimanyu-x/Leetcode/tree/main/2500-delete-greatest-value-in-each-row/) | Easy |
 | [2974-minimum-number-game](https://github.com/abhimanyu-x/Leetcode/tree/main/2974-minimum-number-game/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
@@ -384,6 +388,7 @@
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2500-delete-greatest-value-in-each-row](https://github.com/abhimanyu-x/Leetcode/tree/main/2500-delete-greatest-value-in-each-row/) | Easy |
 | [2965-find-missing-and-repeated-values](https://github.com/abhimanyu-x/Leetcode/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 ## Binary Indexed Tree
 | Problem Name | Difficulty |
