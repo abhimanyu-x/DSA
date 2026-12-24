@@ -85,6 +85,7 @@
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/abhimanyu-x/Leetcode/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0938-range-sum-of-bst](https://github.com/abhimanyu-x/Leetcode/tree/main/0938-range-sum-of-bst/) | Easy |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/abhimanyu-x/Leetcode/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
+| [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/abhimanyu-x/Leetcode/tree/main/1022-sum-of-root-to-leaf-binary-numbers/) | Easy |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/abhimanyu-x/Leetcode/tree/main/1038-binary-search-tree-to-greater-sum-tree/) | Medium |
 | [1382-balance-a-binary-search-tree](https://github.com/abhimanyu-x/Leetcode/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/abhimanyu-x/Leetcode/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
@@ -94,6 +95,7 @@
 | [0386-lexicographical-numbers](https://github.com/abhimanyu-x/Leetcode/tree/main/0386-lexicographical-numbers/) | Medium |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/abhimanyu-x/Leetcode/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0938-range-sum-of-bst](https://github.com/abhimanyu-x/Leetcode/tree/main/0938-range-sum-of-bst/) | Easy |
+| [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/abhimanyu-x/Leetcode/tree/main/1022-sum-of-root-to-leaf-binary-numbers/) | Easy |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/abhimanyu-x/Leetcode/tree/main/1038-binary-search-tree-to-greater-sum-tree/) | Medium |
 | [1382-balance-a-binary-search-tree](https://github.com/abhimanyu-x/Leetcode/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/abhimanyu-x/Leetcode/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
@@ -117,6 +119,7 @@
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/abhimanyu-x/Leetcode/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0938-range-sum-of-bst](https://github.com/abhimanyu-x/Leetcode/tree/main/0938-range-sum-of-bst/) | Easy |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/abhimanyu-x/Leetcode/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
+| [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/abhimanyu-x/Leetcode/tree/main/1022-sum-of-root-to-leaf-binary-numbers/) | Easy |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/abhimanyu-x/Leetcode/tree/main/1038-binary-search-tree-to-greater-sum-tree/) | Medium |
 | [1382-balance-a-binary-search-tree](https://github.com/abhimanyu-x/Leetcode/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/abhimanyu-x/Leetcode/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
