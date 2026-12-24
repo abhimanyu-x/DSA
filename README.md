@@ -346,6 +346,7 @@
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0461-hamming-distance](https://github.com/abhimanyu-x/Leetcode/tree/main/0461-hamming-distance/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/abhimanyu-x/Leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [2032-two-out-of-three](https://github.com/abhimanyu-x/Leetcode/tree/main/2032-two-out-of-three/) | Easy |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/abhimanyu-x/Leetcode/tree/main/2433-find-the-original-array-of-prefix-xor/) | Medium |
