@@ -52,6 +52,7 @@
 | [1935-maximum-number-of-words-you-can-type](https://github.com/abhimanyu-x/Leetcode/tree/main/1935-maximum-number-of-words-you-can-type/) | Easy |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/abhimanyu-x/Leetcode/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/abhimanyu-x/Leetcode/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
+| [2032-two-out-of-three](https://github.com/abhimanyu-x/Leetcode/tree/main/2032-two-out-of-three/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/abhimanyu-x/Leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2367-number-of-arithmetic-triplets](https://github.com/abhimanyu-x/Leetcode/tree/main/2367-number-of-arithmetic-triplets/) | Easy |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/abhimanyu-x/Leetcode/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
@@ -143,6 +144,7 @@
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/abhimanyu-x/Leetcode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/abhimanyu-x/Leetcode/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/abhimanyu-x/Leetcode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
+| [2032-two-out-of-three](https://github.com/abhimanyu-x/Leetcode/tree/main/2032-two-out-of-three/) | Easy |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/abhimanyu-x/Leetcode/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/abhimanyu-x/Leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/abhimanyu-x/Leetcode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
@@ -345,6 +347,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1684-count-the-number-of-consistent-strings](https://github.com/abhimanyu-x/Leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
+| [2032-two-out-of-three](https://github.com/abhimanyu-x/Leetcode/tree/main/2032-two-out-of-three/) | Easy |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/abhimanyu-x/Leetcode/tree/main/2433-find-the-original-array-of-prefix-xor/) | Medium |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/abhimanyu-x/Leetcode/tree/main/3304-find-the-k-th-character-in-string-game-i/) | Easy |
 | [3370-smallest-number-with-all-set-bits](https://github.com/abhimanyu-x/Leetcode/tree/main/3370-smallest-number-with-all-set-bits/) | Easy |
