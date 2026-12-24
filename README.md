@@ -44,6 +44,7 @@
 | [1128-number-of-equivalent-domino-pairs](https://github.com/abhimanyu-x/Leetcode/tree/main/1128-number-of-equivalent-domino-pairs/) | Easy |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/abhimanyu-x/Leetcode/tree/main/1160-find-words-that-can-be-formed-by-characters/) | Easy |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/abhimanyu-x/Leetcode/tree/main/1347-minimum-number-of-steps-to-make-two-strings-anagram/) | Medium |
+| [1436-destination-city](https://github.com/abhimanyu-x/Leetcode/tree/main/1436-destination-city/) | Easy |
 | [1630-arithmetic-subarrays](https://github.com/abhimanyu-x/Leetcode/tree/main/1630-arithmetic-subarrays/) | Medium |
 | [1636-sort-array-by-increasing-frequency](https://github.com/abhimanyu-x/Leetcode/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/abhimanyu-x/Leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
@@ -129,6 +130,7 @@
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/abhimanyu-x/Leetcode/tree/main/1160-find-words-that-can-be-formed-by-characters/) | Easy |
 | [1266-minimum-time-visiting-all-points](https://github.com/abhimanyu-x/Leetcode/tree/main/1266-minimum-time-visiting-all-points/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/abhimanyu-x/Leetcode/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
+| [1436-destination-city](https://github.com/abhimanyu-x/Leetcode/tree/main/1436-destination-city/) | Easy |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/abhimanyu-x/Leetcode/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/abhimanyu-x/Leetcode/tree/main/1561-maximum-number-of-coins-you-can-get/) | Medium |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/abhimanyu-x/Leetcode/tree/main/1588-sum-of-all-odd-length-subarrays/) | Easy |
@@ -206,6 +208,7 @@
 | [1108-defanging-an-ip-address](https://github.com/abhimanyu-x/Leetcode/tree/main/1108-defanging-an-ip-address/) | Easy |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/abhimanyu-x/Leetcode/tree/main/1160-find-words-that-can-be-formed-by-characters/) | Easy |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/abhimanyu-x/Leetcode/tree/main/1347-minimum-number-of-steps-to-make-two-strings-anagram/) | Medium |
+| [1436-destination-city](https://github.com/abhimanyu-x/Leetcode/tree/main/1436-destination-city/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/abhimanyu-x/Leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/abhimanyu-x/Leetcode/tree/main/1689-partitioning-into-minimum-number-of-deci-binary-numbers/) | Medium |
 | [1768-merge-strings-alternately](https://github.com/abhimanyu-x/Leetcode/tree/main/1768-merge-strings-alternately/) | Easy |
