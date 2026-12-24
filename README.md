@@ -257,6 +257,7 @@
 | [1551-minimum-operations-to-make-array-equal](https://github.com/abhimanyu-x/Leetcode/tree/main/1551-minimum-operations-to-make-array-equal/) | Medium |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/abhimanyu-x/Leetcode/tree/main/1561-maximum-number-of-coins-you-can-get/) | Medium |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/abhimanyu-x/Leetcode/tree/main/1588-sum-of-all-odd-length-subarrays/) | Easy |
+| [1641-count-sorted-vowel-strings](https://github.com/abhimanyu-x/Leetcode/tree/main/1641-count-sorted-vowel-strings/) | Medium |
 | [1837-sum-of-digits-in-base-k](https://github.com/abhimanyu-x/Leetcode/tree/main/1837-sum-of-digits-in-base-k/) | Easy |
 | [2119-a-number-after-a-double-reversal](https://github.com/abhimanyu-x/Leetcode/tree/main/2119-a-number-after-a-double-reversal/) | Easy |
 | [2169-count-operations-to-obtain-zero](https://github.com/abhimanyu-x/Leetcode/tree/main/2169-count-operations-to-obtain-zero/) | Easy |
@@ -382,6 +383,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0877-stone-game](https://github.com/abhimanyu-x/Leetcode/tree/main/0877-stone-game/) | Medium |
+| [1641-count-sorted-vowel-strings](https://github.com/abhimanyu-x/Leetcode/tree/main/1641-count-sorted-vowel-strings/) | Medium |
 ## Minimax
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -416,6 +418,7 @@
 ## Combinatorics
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1641-count-sorted-vowel-strings](https://github.com/abhimanyu-x/Leetcode/tree/main/1641-count-sorted-vowel-strings/) | Medium |
 | [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/abhimanyu-x/Leetcode/tree/main/3461-check-if-digits-are-equal-in-string-after-operations-i/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
