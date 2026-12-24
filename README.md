@@ -58,6 +58,7 @@
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/abhimanyu-x/Leetcode/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/abhimanyu-x/Leetcode/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i/) | Medium |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/abhimanyu-x/Leetcode/tree/main/2610-convert-an-array-into-a-2d-array-with-conditions/) | Medium |
+| [2716-minimize-string-length](https://github.com/abhimanyu-x/Leetcode/tree/main/2716-minimize-string-length/) | Easy |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/abhimanyu-x/Leetcode/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [2965-find-missing-and-repeated-values](https://github.com/abhimanyu-x/Leetcode/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/abhimanyu-x/Leetcode/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
@@ -225,6 +226,7 @@
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/abhimanyu-x/Leetcode/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
 | [2315-count-asterisks](https://github.com/abhimanyu-x/Leetcode/tree/main/2315-count-asterisks/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/abhimanyu-x/Leetcode/tree/main/2390-removing-stars-from-a-string/) | Medium |
+| [2716-minimize-string-length](https://github.com/abhimanyu-x/Leetcode/tree/main/2716-minimize-string-length/) | Easy |
 | [2785-sort-vowels-in-a-string](https://github.com/abhimanyu-x/Leetcode/tree/main/2785-sort-vowels-in-a-string/) | Medium |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/abhimanyu-x/Leetcode/tree/main/2828-check-if-a-string-is-an-acronym-of-words/) | Easy |
 | [2864-maximum-odd-binary-number](https://github.com/abhimanyu-x/Leetcode/tree/main/2864-maximum-odd-binary-number/) | Easy |
