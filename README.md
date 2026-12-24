@@ -164,6 +164,7 @@
 | [3731-find-missing-elements](https://github.com/abhimanyu-x/Leetcode/tree/main/3731-find-missing-elements/) | Easy |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/abhimanyu-x/Leetcode/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3875-construct-uniform-parity-array-i](https://github.com/abhimanyu-x/Leetcode/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
+| [3917-count-indices-with-opposite-parity](https://github.com/abhimanyu-x/Leetcode/tree/main/3917-count-indices-with-opposite-parity/) | Easy |
 | [4020-elevator-requests-i](https://github.com/abhimanyu-x/Leetcode/tree/main/4020-elevator-requests-i/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
