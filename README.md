@@ -154,6 +154,7 @@
 | [2500-delete-greatest-value-in-each-row](https://github.com/abhimanyu-x/Leetcode/tree/main/2500-delete-greatest-value-in-each-row/) | Easy |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/abhimanyu-x/Leetcode/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i/) | Medium |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/abhimanyu-x/Leetcode/tree/main/2610-convert-an-array-into-a-2d-array-with-conditions/) | Medium |
+| [2656-maximum-sum-with-exactly-k-elements](https://github.com/abhimanyu-x/Leetcode/tree/main/2656-maximum-sum-with-exactly-k-elements/) | Easy |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/abhimanyu-x/Leetcode/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/abhimanyu-x/Leetcode/tree/main/2828-check-if-a-string-is-an-acronym-of-words/) | Easy |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/abhimanyu-x/Leetcode/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
@@ -185,6 +186,7 @@
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/abhimanyu-x/Leetcode/tree/main/1827-minimum-operations-to-make-the-array-increasing/) | Easy |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/abhimanyu-x/Leetcode/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/abhimanyu-x/Leetcode/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i/) | Medium |
+| [2656-maximum-sum-with-exactly-k-elements](https://github.com/abhimanyu-x/Leetcode/tree/main/2656-maximum-sum-with-exactly-k-elements/) | Easy |
 | [2864-maximum-odd-binary-number](https://github.com/abhimanyu-x/Leetcode/tree/main/2864-maximum-odd-binary-number/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/abhimanyu-x/Leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Sorting
