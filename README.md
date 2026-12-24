@@ -227,6 +227,7 @@
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/abhimanyu-x/Leetcode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/abhimanyu-x/Leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/abhimanyu-x/Leetcode/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
+| [2278-percentage-of-letter-in-string](https://github.com/abhimanyu-x/Leetcode/tree/main/2278-percentage-of-letter-in-string/) | Easy |
 | [2315-count-asterisks](https://github.com/abhimanyu-x/Leetcode/tree/main/2315-count-asterisks/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/abhimanyu-x/Leetcode/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [2716-minimize-string-length](https://github.com/abhimanyu-x/Leetcode/tree/main/2716-minimize-string-length/) | Easy |
