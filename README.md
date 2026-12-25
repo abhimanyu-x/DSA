@@ -66,6 +66,7 @@
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/abhimanyu-x/Leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3731-find-missing-elements](https://github.com/abhimanyu-x/Leetcode/tree/main/3731-find-missing-elements/) | Easy |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/abhimanyu-x/Leetcode/tree/main/3760-maximum-substrings-with-distinct-start/) | Medium |
+| [3941-password-strength](https://github.com/abhimanyu-x/Leetcode/tree/main/3941-password-strength/) | Medium |
 | [3945-digit-frequency-score](https://github.com/abhimanyu-x/Leetcode/tree/main/3945-digit-frequency-score/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -254,6 +255,7 @@
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/abhimanyu-x/Leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/abhimanyu-x/Leetcode/tree/main/3760-maximum-substrings-with-distinct-start/) | Medium |
 | [3894-traffic-signal-color](https://github.com/abhimanyu-x/Leetcode/tree/main/3894-traffic-signal-color/) | Easy |
+| [3941-password-strength](https://github.com/abhimanyu-x/Leetcode/tree/main/3941-password-strength/) | Medium |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
