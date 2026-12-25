@@ -94,6 +94,7 @@
 | ------- | ------- |
 | [0386-lexicographical-numbers](https://github.com/abhimanyu-x/Leetcode/tree/main/0386-lexicographical-numbers/) | Medium |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/abhimanyu-x/Leetcode/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/abhimanyu-x/Leetcode/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0938-range-sum-of-bst](https://github.com/abhimanyu-x/Leetcode/tree/main/0938-range-sum-of-bst/) | Easy |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/abhimanyu-x/Leetcode/tree/main/1022-sum-of-root-to-leaf-binary-numbers/) | Easy |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/abhimanyu-x/Leetcode/tree/main/1038-binary-search-tree-to-greater-sum-tree/) | Medium |
@@ -103,6 +104,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/abhimanyu-x/Leetcode/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/abhimanyu-x/Leetcode/tree/main/0672-bulb-switcher-ii/) | Medium |
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -262,6 +264,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/abhimanyu-x/Leetcode/tree/main/0319-bulb-switcher/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/abhimanyu-x/Leetcode/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0869-reordered-power-of-2](https://github.com/abhimanyu-x/Leetcode/tree/main/0869-reordered-power-of-2/) | Medium |
 | [0877-stone-game](https://github.com/abhimanyu-x/Leetcode/tree/main/0877-stone-game/) | Medium |
 | [1266-minimum-time-visiting-all-points](https://github.com/abhimanyu-x/Leetcode/tree/main/1266-minimum-time-visiting-all-points/) | Easy |
@@ -353,6 +356,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0461-hamming-distance](https://github.com/abhimanyu-x/Leetcode/tree/main/0461-hamming-distance/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/abhimanyu-x/Leetcode/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1684-count-the-number-of-consistent-strings](https://github.com/abhimanyu-x/Leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [2032-two-out-of-three](https://github.com/abhimanyu-x/Leetcode/tree/main/2032-two-out-of-three/) | Easy |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/abhimanyu-x/Leetcode/tree/main/2433-find-the-original-array-of-prefix-xor/) | Medium |
