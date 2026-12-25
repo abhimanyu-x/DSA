@@ -229,6 +229,7 @@
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/abhimanyu-x/Leetcode/tree/main/1689-partitioning-into-minimum-number-of-deci-binary-numbers/) | Medium |
 | [1768-merge-strings-alternately](https://github.com/abhimanyu-x/Leetcode/tree/main/1768-merge-strings-alternately/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/abhimanyu-x/Leetcode/tree/main/1844-replace-all-digits-with-characters/) | Easy |
+| [1880-check-if-word-equals-summation-of-two-words](https://github.com/abhimanyu-x/Leetcode/tree/main/1880-check-if-word-equals-summation-of-two-words/) | Easy |
 | [1935-maximum-number-of-words-you-can-type](https://github.com/abhimanyu-x/Leetcode/tree/main/1935-maximum-number-of-words-you-can-type/) | Easy |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/abhimanyu-x/Leetcode/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/abhimanyu-x/Leetcode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
