@@ -163,6 +163,7 @@
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/abhimanyu-x/Leetcode/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i/) | Medium |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/abhimanyu-x/Leetcode/tree/main/2610-convert-an-array-into-a-2d-array-with-conditions/) | Medium |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/abhimanyu-x/Leetcode/tree/main/2656-maximum-sum-with-exactly-k-elements/) | Easy |
+| [2788-split-strings-by-separator](https://github.com/abhimanyu-x/Leetcode/tree/main/2788-split-strings-by-separator/) | Easy |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/abhimanyu-x/Leetcode/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/abhimanyu-x/Leetcode/tree/main/2828-check-if-a-string-is-an-acronym-of-words/) | Easy |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/abhimanyu-x/Leetcode/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
@@ -234,6 +235,7 @@
 | [2390-removing-stars-from-a-string](https://github.com/abhimanyu-x/Leetcode/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [2716-minimize-string-length](https://github.com/abhimanyu-x/Leetcode/tree/main/2716-minimize-string-length/) | Easy |
 | [2785-sort-vowels-in-a-string](https://github.com/abhimanyu-x/Leetcode/tree/main/2785-sort-vowels-in-a-string/) | Medium |
+| [2788-split-strings-by-separator](https://github.com/abhimanyu-x/Leetcode/tree/main/2788-split-strings-by-separator/) | Easy |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/abhimanyu-x/Leetcode/tree/main/2828-check-if-a-string-is-an-acronym-of-words/) | Easy |
 | [2864-maximum-odd-binary-number](https://github.com/abhimanyu-x/Leetcode/tree/main/2864-maximum-odd-binary-number/) | Easy |
 | [2942-find-words-containing-character](https://github.com/abhimanyu-x/Leetcode/tree/main/2942-find-words-containing-character/) | Easy |
