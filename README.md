@@ -293,6 +293,7 @@
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/abhimanyu-x/Leetcode/tree/main/1561-maximum-number-of-coins-you-can-get/) | Medium |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/abhimanyu-x/Leetcode/tree/main/1588-sum-of-all-odd-length-subarrays/) | Easy |
 | [1641-count-sorted-vowel-strings](https://github.com/abhimanyu-x/Leetcode/tree/main/1641-count-sorted-vowel-strings/) | Medium |
+| [1780-check-if-number-is-a-sum-of-powers-of-three](https://github.com/abhimanyu-x/Leetcode/tree/main/1780-check-if-number-is-a-sum-of-powers-of-three/) | Medium |
 | [1837-sum-of-digits-in-base-k](https://github.com/abhimanyu-x/Leetcode/tree/main/1837-sum-of-digits-in-base-k/) | Easy |
 | [2119-a-number-after-a-double-reversal](https://github.com/abhimanyu-x/Leetcode/tree/main/2119-a-number-after-a-double-reversal/) | Easy |
 | [2169-count-operations-to-obtain-zero](https://github.com/abhimanyu-x/Leetcode/tree/main/2169-count-operations-to-obtain-zero/) | Easy |
