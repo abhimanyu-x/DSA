@@ -116,6 +116,7 @@
 | [0938-range-sum-of-bst](https://github.com/abhimanyu-x/Leetcode/tree/main/0938-range-sum-of-bst/) | Easy |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/abhimanyu-x/Leetcode/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/abhimanyu-x/Leetcode/tree/main/1038-binary-search-tree-to-greater-sum-tree/) | Medium |
+| [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/abhimanyu-x/Leetcode/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
 | [1382-balance-a-binary-search-tree](https://github.com/abhimanyu-x/Leetcode/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/abhimanyu-x/Leetcode/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/abhimanyu-x/Leetcode/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i/) | Medium |
@@ -144,6 +145,7 @@
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/abhimanyu-x/Leetcode/tree/main/1160-find-words-that-can-be-formed-by-characters/) | Easy |
 | [1266-minimum-time-visiting-all-points](https://github.com/abhimanyu-x/Leetcode/tree/main/1266-minimum-time-visiting-all-points/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/abhimanyu-x/Leetcode/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
+| [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/abhimanyu-x/Leetcode/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
 | [1436-destination-city](https://github.com/abhimanyu-x/Leetcode/tree/main/1436-destination-city/) | Easy |
 | [1450-number-of-students-doing-homework-at-a-given-time](https://github.com/abhimanyu-x/Leetcode/tree/main/1450-number-of-students-doing-homework-at-a-given-time/) | Easy |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/abhimanyu-x/Leetcode/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
@@ -443,6 +445,7 @@
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/abhimanyu-x/Leetcode/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
 | [2500-delete-greatest-value-in-each-row](https://github.com/abhimanyu-x/Leetcode/tree/main/2500-delete-greatest-value-in-each-row/) | Easy |
 | [2965-find-missing-and-repeated-values](https://github.com/abhimanyu-x/Leetcode/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 ## Binary Indexed Tree
