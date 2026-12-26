@@ -161,6 +161,7 @@
 | [1732-find-the-highest-altitude](https://github.com/abhimanyu-x/Leetcode/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/abhimanyu-x/Leetcode/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/abhimanyu-x/Leetcode/tree/main/1827-minimum-operations-to-make-the-array-increasing/) | Easy |
+| [1833-maximum-ice-cream-bars](https://github.com/abhimanyu-x/Leetcode/tree/main/1833-maximum-ice-cream-bars/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/abhimanyu-x/Leetcode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/abhimanyu-x/Leetcode/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/abhimanyu-x/Leetcode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
@@ -209,6 +210,7 @@
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/abhimanyu-x/Leetcode/tree/main/1561-maximum-number-of-coins-you-can-get/) | Medium |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/abhimanyu-x/Leetcode/tree/main/1689-partitioning-into-minimum-number-of-deci-binary-numbers/) | Medium |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/abhimanyu-x/Leetcode/tree/main/1827-minimum-operations-to-make-the-array-increasing/) | Easy |
+| [1833-maximum-ice-cream-bars](https://github.com/abhimanyu-x/Leetcode/tree/main/1833-maximum-ice-cream-bars/) | Medium |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/abhimanyu-x/Leetcode/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/abhimanyu-x/Leetcode/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i/) | Medium |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/abhimanyu-x/Leetcode/tree/main/2656-maximum-sum-with-exactly-k-elements/) | Easy |
@@ -221,6 +223,7 @@
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/abhimanyu-x/Leetcode/tree/main/1561-maximum-number-of-coins-you-can-get/) | Medium |
 | [1630-arithmetic-subarrays](https://github.com/abhimanyu-x/Leetcode/tree/main/1630-arithmetic-subarrays/) | Medium |
 | [1636-sort-array-by-increasing-frequency](https://github.com/abhimanyu-x/Leetcode/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
+| [1833-maximum-ice-cream-bars](https://github.com/abhimanyu-x/Leetcode/tree/main/1833-maximum-ice-cream-bars/) | Medium |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/abhimanyu-x/Leetcode/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
 | [2500-delete-greatest-value-in-each-row](https://github.com/abhimanyu-x/Leetcode/tree/main/2500-delete-greatest-value-in-each-row/) | Easy |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/abhimanyu-x/Leetcode/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i/) | Medium |
@@ -396,6 +399,7 @@
 ## Counting Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1833-maximum-ice-cream-bars](https://github.com/abhimanyu-x/Leetcode/tree/main/1833-maximum-ice-cream-bars/) | Medium |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/abhimanyu-x/Leetcode/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
 ## Game Theory
 | Problem Name | Difficulty |
