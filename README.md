@@ -62,6 +62,7 @@
 | ------- | ------- |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/abhimanyu-x/Leetcode/tree/main/3726-remove-zeros-in-decimal-representation/) | Easy |
 | [3894-traffic-signal-color](https://github.com/abhimanyu-x/Leetcode/tree/main/3894-traffic-signal-color/) | Easy |
+| [3918-sum-of-primes-between-number-and-its-reverse](https://github.com/abhimanyu-x/Leetcode/tree/main/3918-sum-of-primes-between-number-and-its-reverse/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -79,4 +80,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3903-smallest-stable-index-i](https://github.com/abhimanyu-x/Leetcode/tree/main/3903-smallest-stable-index-i/) | Easy |
+## Number Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3918-sum-of-primes-between-number-and-its-reverse](https://github.com/abhimanyu-x/Leetcode/tree/main/3918-sum-of-primes-between-number-and-its-reverse/) | Medium |
 <!---LeetCode Topics End-->
