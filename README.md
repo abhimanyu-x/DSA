@@ -48,6 +48,7 @@
 | [1122-relative-sort-array](https://github.com/abhimanyu-x/Leetcode/tree/main/1122-relative-sort-array/) | Easy |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/abhimanyu-x/Leetcode/tree/main/1460-make-two-arrays-equal-by-reversing-subarrays/) | Easy |
 | [2966-divide-array-into-arrays-with-max-difference](https://github.com/abhimanyu-x/Leetcode/tree/main/2966-divide-array-into-arrays-with-max-difference/) | Medium |
+| [3079-find-the-sum-of-encrypted-integers](https://github.com/abhimanyu-x/Leetcode/tree/main/3079-find-the-sum-of-encrypted-integers/) | Easy |
 | [3903-smallest-stable-index-i](https://github.com/abhimanyu-x/Leetcode/tree/main/3903-smallest-stable-index-i/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
@@ -62,6 +63,7 @@
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [3079-find-the-sum-of-encrypted-integers](https://github.com/abhimanyu-x/Leetcode/tree/main/3079-find-the-sum-of-encrypted-integers/) | Easy |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/abhimanyu-x/Leetcode/tree/main/3726-remove-zeros-in-decimal-representation/) | Easy |
 | [3894-traffic-signal-color](https://github.com/abhimanyu-x/Leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 | [3918-sum-of-primes-between-number-and-its-reverse](https://github.com/abhimanyu-x/Leetcode/tree/main/3918-sum-of-primes-between-number-and-its-reverse/) | Medium |
