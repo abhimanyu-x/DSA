@@ -45,6 +45,7 @@
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/abhimanyu-x/Leetcode/tree/main/1460-make-two-arrays-equal-by-reversing-subarrays/) | Easy |
 | [2966-divide-array-into-arrays-with-max-difference](https://github.com/abhimanyu-x/Leetcode/tree/main/2966-divide-array-into-arrays-with-max-difference/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
@@ -53,6 +54,7 @@
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/abhimanyu-x/Leetcode/tree/main/1460-make-two-arrays-equal-by-reversing-subarrays/) | Easy |
 | [2966-divide-array-into-arrays-with-max-difference](https://github.com/abhimanyu-x/Leetcode/tree/main/2966-divide-array-into-arrays-with-max-difference/) | Medium |
 ## Math
 | Problem Name | Difficulty |
@@ -66,4 +68,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3894-traffic-signal-color](https://github.com/abhimanyu-x/Leetcode/tree/main/3894-traffic-signal-color/) | Easy |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/abhimanyu-x/Leetcode/tree/main/1460-make-two-arrays-equal-by-reversing-subarrays/) | Easy |
 <!---LeetCode Topics End-->
