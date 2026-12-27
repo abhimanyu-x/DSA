@@ -45,6 +45,7 @@
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1122-relative-sort-array](https://github.com/abhimanyu-x/Leetcode/tree/main/1122-relative-sort-array/) | Easy |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/abhimanyu-x/Leetcode/tree/main/1460-make-two-arrays-equal-by-reversing-subarrays/) | Easy |
 | [2966-divide-array-into-arrays-with-max-difference](https://github.com/abhimanyu-x/Leetcode/tree/main/2966-divide-array-into-arrays-with-max-difference/) | Medium |
 | [3903-smallest-stable-index-i](https://github.com/abhimanyu-x/Leetcode/tree/main/3903-smallest-stable-index-i/) | Easy |
@@ -55,6 +56,7 @@
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1122-relative-sort-array](https://github.com/abhimanyu-x/Leetcode/tree/main/1122-relative-sort-array/) | Easy |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/abhimanyu-x/Leetcode/tree/main/1460-make-two-arrays-equal-by-reversing-subarrays/) | Easy |
 | [2966-divide-array-into-arrays-with-max-difference](https://github.com/abhimanyu-x/Leetcode/tree/main/2966-divide-array-into-arrays-with-max-difference/) | Medium |
 ## Math
@@ -75,6 +77,7 @@
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1122-relative-sort-array](https://github.com/abhimanyu-x/Leetcode/tree/main/1122-relative-sort-array/) | Easy |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/abhimanyu-x/Leetcode/tree/main/1460-make-two-arrays-equal-by-reversing-subarrays/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
@@ -84,4 +87,16 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3918-sum-of-primes-between-number-and-its-reverse](https://github.com/abhimanyu-x/Leetcode/tree/main/3918-sum-of-primes-between-number-and-its-reverse/) | Medium |
+## Counting Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1122-relative-sort-array](https://github.com/abhimanyu-x/Leetcode/tree/main/1122-relative-sort-array/) | Easy |
+## Quicksort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1122-relative-sort-array](https://github.com/abhimanyu-x/Leetcode/tree/main/1122-relative-sort-array/) | Easy |
+## Bubble Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1122-relative-sort-array](https://github.com/abhimanyu-x/Leetcode/tree/main/1122-relative-sort-array/) | Easy |
 <!---LeetCode Topics End-->
