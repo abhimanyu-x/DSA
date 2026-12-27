@@ -60,6 +60,7 @@
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [3726-remove-zeros-in-decimal-representation](https://github.com/abhimanyu-x/Leetcode/tree/main/3726-remove-zeros-in-decimal-representation/) | Easy |
 | [3894-traffic-signal-color](https://github.com/abhimanyu-x/Leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 ## String
 | Problem Name | Difficulty |
@@ -68,6 +69,7 @@
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [3726-remove-zeros-in-decimal-representation](https://github.com/abhimanyu-x/Leetcode/tree/main/3726-remove-zeros-in-decimal-representation/) | Easy |
 | [3894-traffic-signal-color](https://github.com/abhimanyu-x/Leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
