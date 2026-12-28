@@ -112,4 +112,9 @@
 | ------- | ------- |
 | [0015-3sum](https://github.com/abhimanyu-x/Leetcode/tree/main/0015-3sum/) | Medium |
 | [0018-4sum](https://github.com/abhimanyu-x/Leetcode/tree/main/0018-4sum/) | Medium |
+| [1721-swapping-nodes-in-a-linked-list](https://github.com/abhimanyu-x/Leetcode/tree/main/1721-swapping-nodes-in-a-linked-list/) | Medium |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1721-swapping-nodes-in-a-linked-list](https://github.com/abhimanyu-x/Leetcode/tree/main/1721-swapping-nodes-in-a-linked-list/) | Medium |
 <!---LeetCode Topics End-->
