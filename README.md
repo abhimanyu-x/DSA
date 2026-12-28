@@ -50,6 +50,7 @@
 | [1122-relative-sort-array](https://github.com/abhimanyu-x/Leetcode/tree/main/1122-relative-sort-array/) | Easy |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/abhimanyu-x/Leetcode/tree/main/1460-make-two-arrays-equal-by-reversing-subarrays/) | Easy |
 | [1991-find-the-middle-index-in-array](https://github.com/abhimanyu-x/Leetcode/tree/main/1991-find-the-middle-index-in-array/) | Easy |
+| [2744-find-maximum-number-of-string-pairs](https://github.com/abhimanyu-x/Leetcode/tree/main/2744-find-maximum-number-of-string-pairs/) | Easy |
 | [2966-divide-array-into-arrays-with-max-difference](https://github.com/abhimanyu-x/Leetcode/tree/main/2966-divide-array-into-arrays-with-max-difference/) | Medium |
 | [3079-find-the-sum-of-encrypted-integers](https://github.com/abhimanyu-x/Leetcode/tree/main/3079-find-the-sum-of-encrypted-integers/) | Easy |
 | [3903-smallest-stable-index-i](https://github.com/abhimanyu-x/Leetcode/tree/main/3903-smallest-stable-index-i/) | Easy |
@@ -77,10 +78,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2405-optimal-partition-of-string](https://github.com/abhimanyu-x/Leetcode/tree/main/2405-optimal-partition-of-string/) | Medium |
+| [2744-find-maximum-number-of-string-pairs](https://github.com/abhimanyu-x/Leetcode/tree/main/2744-find-maximum-number-of-string-pairs/) | Easy |
 | [3894-traffic-signal-color](https://github.com/abhimanyu-x/Leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2744-find-maximum-number-of-string-pairs](https://github.com/abhimanyu-x/Leetcode/tree/main/2744-find-maximum-number-of-string-pairs/) | Easy |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/abhimanyu-x/Leetcode/tree/main/3726-remove-zeros-in-decimal-representation/) | Easy |
 | [3894-traffic-signal-color](https://github.com/abhimanyu-x/Leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Hash Table
@@ -89,6 +92,7 @@
 | [1122-relative-sort-array](https://github.com/abhimanyu-x/Leetcode/tree/main/1122-relative-sort-array/) | Easy |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/abhimanyu-x/Leetcode/tree/main/1460-make-two-arrays-equal-by-reversing-subarrays/) | Easy |
 | [2405-optimal-partition-of-string](https://github.com/abhimanyu-x/Leetcode/tree/main/2405-optimal-partition-of-string/) | Medium |
+| [2744-find-maximum-number-of-string-pairs](https://github.com/abhimanyu-x/Leetcode/tree/main/2744-find-maximum-number-of-string-pairs/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
