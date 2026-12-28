@@ -74,6 +74,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3079-find-the-sum-of-encrypted-integers](https://github.com/abhimanyu-x/Leetcode/tree/main/3079-find-the-sum-of-encrypted-integers/) | Easy |
+| [3100-water-bottles-ii](https://github.com/abhimanyu-x/Leetcode/tree/main/3100-water-bottles-ii/) | Medium |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/abhimanyu-x/Leetcode/tree/main/3726-remove-zeros-in-decimal-representation/) | Easy |
 | [3894-traffic-signal-color](https://github.com/abhimanyu-x/Leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 | [3918-sum-of-primes-between-number-and-its-reverse](https://github.com/abhimanyu-x/Leetcode/tree/main/3918-sum-of-primes-between-number-and-its-reverse/) | Medium |
@@ -89,6 +90,7 @@
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/abhimanyu-x/Leetcode/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
 | [2079-watering-plants](https://github.com/abhimanyu-x/Leetcode/tree/main/2079-watering-plants/) | Medium |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/abhimanyu-x/Leetcode/tree/main/2744-find-maximum-number-of-string-pairs/) | Easy |
+| [3100-water-bottles-ii](https://github.com/abhimanyu-x/Leetcode/tree/main/3100-water-bottles-ii/) | Medium |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/abhimanyu-x/Leetcode/tree/main/3726-remove-zeros-in-decimal-representation/) | Easy |
 | [3894-traffic-signal-color](https://github.com/abhimanyu-x/Leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Hash Table
