@@ -50,6 +50,7 @@
 | [1122-relative-sort-array](https://github.com/abhimanyu-x/Leetcode/tree/main/1122-relative-sort-array/) | Easy |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/abhimanyu-x/Leetcode/tree/main/1460-make-two-arrays-equal-by-reversing-subarrays/) | Easy |
 | [1991-find-the-middle-index-in-array](https://github.com/abhimanyu-x/Leetcode/tree/main/1991-find-the-middle-index-in-array/) | Easy |
+| [2270-number-of-ways-to-split-array](https://github.com/abhimanyu-x/Leetcode/tree/main/2270-number-of-ways-to-split-array/) | Medium |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/abhimanyu-x/Leetcode/tree/main/2744-find-maximum-number-of-string-pairs/) | Easy |
 | [2966-divide-array-into-arrays-with-max-difference](https://github.com/abhimanyu-x/Leetcode/tree/main/2966-divide-array-into-arrays-with-max-difference/) | Medium |
 | [3079-find-the-sum-of-encrypted-integers](https://github.com/abhimanyu-x/Leetcode/tree/main/3079-find-the-sum-of-encrypted-integers/) | Easy |
@@ -97,6 +98,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1991-find-the-middle-index-in-array](https://github.com/abhimanyu-x/Leetcode/tree/main/1991-find-the-middle-index-in-array/) | Easy |
+| [2270-number-of-ways-to-split-array](https://github.com/abhimanyu-x/Leetcode/tree/main/2270-number-of-ways-to-split-array/) | Medium |
 | [3903-smallest-stable-index-i](https://github.com/abhimanyu-x/Leetcode/tree/main/3903-smallest-stable-index-i/) | Easy |
 ## Number Theory
 | Problem Name | Difficulty |
