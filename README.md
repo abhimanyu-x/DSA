@@ -56,6 +56,7 @@
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2405-optimal-partition-of-string](https://github.com/abhimanyu-x/Leetcode/tree/main/2405-optimal-partition-of-string/) | Medium |
 | [2966-divide-array-into-arrays-with-max-difference](https://github.com/abhimanyu-x/Leetcode/tree/main/2966-divide-array-into-arrays-with-max-difference/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
@@ -75,6 +76,7 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2405-optimal-partition-of-string](https://github.com/abhimanyu-x/Leetcode/tree/main/2405-optimal-partition-of-string/) | Medium |
 | [3894-traffic-signal-color](https://github.com/abhimanyu-x/Leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
@@ -86,6 +88,7 @@
 | ------- | ------- |
 | [1122-relative-sort-array](https://github.com/abhimanyu-x/Leetcode/tree/main/1122-relative-sort-array/) | Easy |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/abhimanyu-x/Leetcode/tree/main/1460-make-two-arrays-equal-by-reversing-subarrays/) | Easy |
+| [2405-optimal-partition-of-string](https://github.com/abhimanyu-x/Leetcode/tree/main/2405-optimal-partition-of-string/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
