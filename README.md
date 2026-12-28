@@ -51,6 +51,7 @@
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/abhimanyu-x/Leetcode/tree/main/1460-make-two-arrays-equal-by-reversing-subarrays/) | Easy |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/abhimanyu-x/Leetcode/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
 | [1991-find-the-middle-index-in-array](https://github.com/abhimanyu-x/Leetcode/tree/main/1991-find-the-middle-index-in-array/) | Easy |
+| [2079-watering-plants](https://github.com/abhimanyu-x/Leetcode/tree/main/2079-watering-plants/) | Medium |
 | [2270-number-of-ways-to-split-array](https://github.com/abhimanyu-x/Leetcode/tree/main/2270-number-of-ways-to-split-array/) | Medium |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/abhimanyu-x/Leetcode/tree/main/2744-find-maximum-number-of-string-pairs/) | Easy |
 | [2966-divide-array-into-arrays-with-max-difference](https://github.com/abhimanyu-x/Leetcode/tree/main/2966-divide-array-into-arrays-with-max-difference/) | Medium |
@@ -86,6 +87,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/abhimanyu-x/Leetcode/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
+| [2079-watering-plants](https://github.com/abhimanyu-x/Leetcode/tree/main/2079-watering-plants/) | Medium |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/abhimanyu-x/Leetcode/tree/main/2744-find-maximum-number-of-string-pairs/) | Easy |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/abhimanyu-x/Leetcode/tree/main/3726-remove-zeros-in-decimal-representation/) | Easy |
 | [3894-traffic-signal-color](https://github.com/abhimanyu-x/Leetcode/tree/main/3894-traffic-signal-color/) | Easy |
