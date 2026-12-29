@@ -72,6 +72,7 @@
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2325-decode-the-message](https://github.com/abhimanyu-x/Leetcode/tree/main/2325-decode-the-message/) | Easy |
 | [3184-count-pairs-that-form-a-complete-day-i](https://github.com/abhimanyu-x/Leetcode/tree/main/3184-count-pairs-that-form-a-complete-day-i/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
@@ -90,4 +91,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/abhimanyu-x/Leetcode/tree/main/2160-minimum-sum-of-four-digit-number-after-splitting-digits/) | Easy |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2325-decode-the-message](https://github.com/abhimanyu-x/Leetcode/tree/main/2325-decode-the-message/) | Easy |
 <!---LeetCode Topics End-->
