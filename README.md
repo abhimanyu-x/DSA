@@ -50,6 +50,7 @@
 | [1122-relative-sort-array](https://github.com/abhimanyu-x/Leetcode/tree/main/1122-relative-sort-array/) | Easy |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/abhimanyu-x/Leetcode/tree/main/1460-make-two-arrays-equal-by-reversing-subarrays/) | Easy |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/abhimanyu-x/Leetcode/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
+| [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/abhimanyu-x/Leetcode/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1991-find-the-middle-index-in-array](https://github.com/abhimanyu-x/Leetcode/tree/main/1991-find-the-middle-index-in-array/) | Easy |
 | [2079-watering-plants](https://github.com/abhimanyu-x/Leetcode/tree/main/2079-watering-plants/) | Medium |
 | [2270-number-of-ways-to-split-array](https://github.com/abhimanyu-x/Leetcode/tree/main/2270-number-of-ways-to-split-array/) | Medium |
@@ -83,6 +84,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0537-complex-number-multiplication](https://github.com/abhimanyu-x/Leetcode/tree/main/0537-complex-number-multiplication/) | Medium |
+| [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/abhimanyu-x/Leetcode/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [2405-optimal-partition-of-string](https://github.com/abhimanyu-x/Leetcode/tree/main/2405-optimal-partition-of-string/) | Medium |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/abhimanyu-x/Leetcode/tree/main/2744-find-maximum-number-of-string-pairs/) | Easy |
 | [3894-traffic-signal-color](https://github.com/abhimanyu-x/Leetcode/tree/main/3894-traffic-signal-color/) | Easy |
@@ -101,6 +103,7 @@
 | ------- | ------- |
 | [1122-relative-sort-array](https://github.com/abhimanyu-x/Leetcode/tree/main/1122-relative-sort-array/) | Easy |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/abhimanyu-x/Leetcode/tree/main/1460-make-two-arrays-equal-by-reversing-subarrays/) | Easy |
+| [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/abhimanyu-x/Leetcode/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [2405-optimal-partition-of-string](https://github.com/abhimanyu-x/Leetcode/tree/main/2405-optimal-partition-of-string/) | Medium |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/abhimanyu-x/Leetcode/tree/main/2744-find-maximum-number-of-string-pairs/) | Easy |
 ## Prefix Sum
