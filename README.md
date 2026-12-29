@@ -84,6 +84,7 @@
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1716-calculate-money-in-leetcode-bank](https://github.com/abhimanyu-x/Leetcode/tree/main/1716-calculate-money-in-leetcode-bank/) | Easy |
 | [1828-queries-on-number-of-points-inside-a-circle](https://github.com/abhimanyu-x/Leetcode/tree/main/1828-queries-on-number-of-points-inside-a-circle/) | Medium |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/abhimanyu-x/Leetcode/tree/main/2160-minimum-sum-of-four-digit-number-after-splitting-digits/) | Easy |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/abhimanyu-x/Leetcode/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
