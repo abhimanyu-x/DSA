@@ -60,6 +60,7 @@
 | ------- | ------- |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/abhimanyu-x/Leetcode/tree/main/1305-all-elements-in-two-binary-search-trees/) | Medium |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/abhimanyu-x/Leetcode/tree/main/2160-minimum-sum-of-four-digit-number-after-splitting-digits/) | Easy |
+| [3074-apple-redistribution-into-boxes](https://github.com/abhimanyu-x/Leetcode/tree/main/3074-apple-redistribution-into-boxes/) | Easy |
 | [3992-rearrange-string-to-avoid-character-pair](https://github.com/abhimanyu-x/Leetcode/tree/main/3992-rearrange-string-to-avoid-character-pair/) | Easy |
 ## Binary Tree
 | Problem Name | Difficulty |
@@ -73,6 +74,7 @@
 | [2149-rearrange-array-elements-by-sign](https://github.com/abhimanyu-x/Leetcode/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/abhimanyu-x/Leetcode/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
 | [2960-count-tested-devices-after-test-operations](https://github.com/abhimanyu-x/Leetcode/tree/main/2960-count-tested-devices-after-test-operations/) | Easy |
+| [3074-apple-redistribution-into-boxes](https://github.com/abhimanyu-x/Leetcode/tree/main/3074-apple-redistribution-into-boxes/) | Easy |
 | [3184-count-pairs-that-form-a-complete-day-i](https://github.com/abhimanyu-x/Leetcode/tree/main/3184-count-pairs-that-form-a-complete-day-i/) | Easy |
 | [3248-snake-in-matrix](https://github.com/abhimanyu-x/Leetcode/tree/main/3248-snake-in-matrix/) | Easy |
 | [3427-sum-of-variable-length-subarrays](https://github.com/abhimanyu-x/Leetcode/tree/main/3427-sum-of-variable-length-subarrays/) | Easy |
@@ -104,6 +106,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/abhimanyu-x/Leetcode/tree/main/2160-minimum-sum-of-four-digit-number-after-splitting-digits/) | Easy |
+| [3074-apple-redistribution-into-boxes](https://github.com/abhimanyu-x/Leetcode/tree/main/3074-apple-redistribution-into-boxes/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
