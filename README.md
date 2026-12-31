@@ -76,6 +76,7 @@
 | [2960-count-tested-devices-after-test-operations](https://github.com/abhimanyu-x/Leetcode/tree/main/2960-count-tested-devices-after-test-operations/) | Easy |
 | [3074-apple-redistribution-into-boxes](https://github.com/abhimanyu-x/Leetcode/tree/main/3074-apple-redistribution-into-boxes/) | Easy |
 | [3184-count-pairs-that-form-a-complete-day-i](https://github.com/abhimanyu-x/Leetcode/tree/main/3184-count-pairs-that-form-a-complete-day-i/) | Easy |
+| [3195-find-the-minimum-area-to-cover-all-ones-i](https://github.com/abhimanyu-x/Leetcode/tree/main/3195-find-the-minimum-area-to-cover-all-ones-i/) | Medium |
 | [3248-snake-in-matrix](https://github.com/abhimanyu-x/Leetcode/tree/main/3248-snake-in-matrix/) | Easy |
 | [3427-sum-of-variable-length-subarrays](https://github.com/abhimanyu-x/Leetcode/tree/main/3427-sum-of-variable-length-subarrays/) | Easy |
 ## Hash Table
@@ -130,4 +131,8 @@
 | [2149-rearrange-array-elements-by-sign](https://github.com/abhimanyu-x/Leetcode/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2960-count-tested-devices-after-test-operations](https://github.com/abhimanyu-x/Leetcode/tree/main/2960-count-tested-devices-after-test-operations/) | Easy |
 | [3248-snake-in-matrix](https://github.com/abhimanyu-x/Leetcode/tree/main/3248-snake-in-matrix/) | Easy |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3195-find-the-minimum-area-to-cover-all-ones-i](https://github.com/abhimanyu-x/Leetcode/tree/main/3195-find-the-minimum-area-to-cover-all-ones-i/) | Medium |
 <!---LeetCode Topics End-->
