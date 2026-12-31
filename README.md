@@ -135,4 +135,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3195-find-the-minimum-area-to-cover-all-ones-i](https://github.com/abhimanyu-x/Leetcode/tree/main/3195-find-the-minimum-area-to-cover-all-ones-i/) | Medium |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1791-find-center-of-star-graph](https://github.com/abhimanyu-x/Leetcode/tree/main/1791-find-center-of-star-graph/) | Easy |
 <!---LeetCode Topics End-->
