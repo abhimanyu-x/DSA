@@ -61,6 +61,7 @@
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/abhimanyu-x/Leetcode/tree/main/1305-all-elements-in-two-binary-search-trees/) | Medium |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/abhimanyu-x/Leetcode/tree/main/2160-minimum-sum-of-four-digit-number-after-splitting-digits/) | Easy |
 | [3074-apple-redistribution-into-boxes](https://github.com/abhimanyu-x/Leetcode/tree/main/3074-apple-redistribution-into-boxes/) | Easy |
+| [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/abhimanyu-x/Leetcode/tree/main/3684-maximize-sum-of-at-most-k-distinct-elements/) | Easy |
 | [3992-rearrange-string-to-avoid-character-pair](https://github.com/abhimanyu-x/Leetcode/tree/main/3992-rearrange-string-to-avoid-character-pair/) | Easy |
 ## Binary Tree
 | Problem Name | Difficulty |
@@ -80,12 +81,14 @@
 | [3195-find-the-minimum-area-to-cover-all-ones-i](https://github.com/abhimanyu-x/Leetcode/tree/main/3195-find-the-minimum-area-to-cover-all-ones-i/) | Medium |
 | [3248-snake-in-matrix](https://github.com/abhimanyu-x/Leetcode/tree/main/3248-snake-in-matrix/) | Easy |
 | [3427-sum-of-variable-length-subarrays](https://github.com/abhimanyu-x/Leetcode/tree/main/3427-sum-of-variable-length-subarrays/) | Easy |
+| [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/abhimanyu-x/Leetcode/tree/main/3684-maximize-sum-of-at-most-k-distinct-elements/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/abhimanyu-x/Leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2325-decode-the-message](https://github.com/abhimanyu-x/Leetcode/tree/main/2325-decode-the-message/) | Easy |
 | [3184-count-pairs-that-form-a-complete-day-i](https://github.com/abhimanyu-x/Leetcode/tree/main/3184-count-pairs-that-form-a-complete-day-i/) | Easy |
+| [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/abhimanyu-x/Leetcode/tree/main/3684-maximize-sum-of-at-most-k-distinct-elements/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -110,6 +113,7 @@
 | ------- | ------- |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/abhimanyu-x/Leetcode/tree/main/2160-minimum-sum-of-four-digit-number-after-splitting-digits/) | Easy |
 | [3074-apple-redistribution-into-boxes](https://github.com/abhimanyu-x/Leetcode/tree/main/3074-apple-redistribution-into-boxes/) | Easy |
+| [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/abhimanyu-x/Leetcode/tree/main/3684-maximize-sum-of-at-most-k-distinct-elements/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
