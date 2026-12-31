@@ -80,6 +80,7 @@
 | [3184-count-pairs-that-form-a-complete-day-i](https://github.com/abhimanyu-x/Leetcode/tree/main/3184-count-pairs-that-form-a-complete-day-i/) | Easy |
 | [3195-find-the-minimum-area-to-cover-all-ones-i](https://github.com/abhimanyu-x/Leetcode/tree/main/3195-find-the-minimum-area-to-cover-all-ones-i/) | Medium |
 | [3248-snake-in-matrix](https://github.com/abhimanyu-x/Leetcode/tree/main/3248-snake-in-matrix/) | Easy |
+| [3423-maximum-difference-between-adjacent-elements-in-a-circular-array](https://github.com/abhimanyu-x/Leetcode/tree/main/3423-maximum-difference-between-adjacent-elements-in-a-circular-array/) | Easy |
 | [3427-sum-of-variable-length-subarrays](https://github.com/abhimanyu-x/Leetcode/tree/main/3427-sum-of-variable-length-subarrays/) | Easy |
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/abhimanyu-x/Leetcode/tree/main/3684-maximize-sum-of-at-most-k-distinct-elements/) | Easy |
 ## Hash Table
