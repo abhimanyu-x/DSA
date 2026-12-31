@@ -72,6 +72,7 @@
 | [1828-queries-on-number-of-points-inside-a-circle](https://github.com/abhimanyu-x/Leetcode/tree/main/1828-queries-on-number-of-points-inside-a-circle/) | Medium |
 | [2053-kth-distinct-string-in-an-array](https://github.com/abhimanyu-x/Leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/abhimanyu-x/Leetcode/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
+| [2200-find-all-k-distant-indices-in-an-array](https://github.com/abhimanyu-x/Leetcode/tree/main/2200-find-all-k-distant-indices-in-an-array/) | Easy |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/abhimanyu-x/Leetcode/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
 | [2960-count-tested-devices-after-test-operations](https://github.com/abhimanyu-x/Leetcode/tree/main/2960-count-tested-devices-after-test-operations/) | Easy |
 | [3074-apple-redistribution-into-boxes](https://github.com/abhimanyu-x/Leetcode/tree/main/3074-apple-redistribution-into-boxes/) | Easy |
@@ -123,6 +124,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2149-rearrange-array-elements-by-sign](https://github.com/abhimanyu-x/Leetcode/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
+| [2200-find-all-k-distant-indices-in-an-array](https://github.com/abhimanyu-x/Leetcode/tree/main/2200-find-all-k-distant-indices-in-an-array/) | Easy |
 | [3992-rearrange-string-to-avoid-character-pair](https://github.com/abhimanyu-x/Leetcode/tree/main/3992-rearrange-string-to-avoid-character-pair/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
