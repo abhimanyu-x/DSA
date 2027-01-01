@@ -75,6 +75,7 @@
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1817-finding-the-users-active-minutes](https://github.com/abhimanyu-x/Leetcode/tree/main/1817-finding-the-users-active-minutes/) | Medium |
 | [1828-queries-on-number-of-points-inside-a-circle](https://github.com/abhimanyu-x/Leetcode/tree/main/1828-queries-on-number-of-points-inside-a-circle/) | Medium |
 | [2053-kth-distinct-string-in-an-array](https://github.com/abhimanyu-x/Leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/abhimanyu-x/Leetcode/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
@@ -94,6 +95,7 @@
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1817-finding-the-users-active-minutes](https://github.com/abhimanyu-x/Leetcode/tree/main/1817-finding-the-users-active-minutes/) | Medium |
 | [2053-kth-distinct-string-in-an-array](https://github.com/abhimanyu-x/Leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2325-decode-the-message](https://github.com/abhimanyu-x/Leetcode/tree/main/2325-decode-the-message/) | Easy |
 | [2780-minimum-index-of-a-valid-split](https://github.com/abhimanyu-x/Leetcode/tree/main/2780-minimum-index-of-a-valid-split/) | Medium |
