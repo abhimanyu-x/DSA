@@ -135,6 +135,7 @@
 | [2325-decode-the-message](https://github.com/abhimanyu-x/Leetcode/tree/main/2325-decode-the-message/) | Easy |
 | [3227-vowels-game-in-a-string](https://github.com/abhimanyu-x/Leetcode/tree/main/3227-vowels-game-in-a-string/) | Medium |
 | [3248-snake-in-matrix](https://github.com/abhimanyu-x/Leetcode/tree/main/3248-snake-in-matrix/) | Easy |
+| [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/abhimanyu-x/Leetcode/tree/main/3823-reverse-letters-then-special-characters-in-a-string/) | Easy |
 | [3992-rearrange-string-to-avoid-character-pair](https://github.com/abhimanyu-x/Leetcode/tree/main/3992-rearrange-string-to-avoid-character-pair/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
@@ -145,6 +146,7 @@
 | ------- | ------- |
 | [2149-rearrange-array-elements-by-sign](https://github.com/abhimanyu-x/Leetcode/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2200-find-all-k-distant-indices-in-an-array](https://github.com/abhimanyu-x/Leetcode/tree/main/2200-find-all-k-distant-indices-in-an-array/) | Easy |
+| [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/abhimanyu-x/Leetcode/tree/main/3823-reverse-letters-then-special-characters-in-a-string/) | Easy |
 | [3992-rearrange-string-to-avoid-character-pair](https://github.com/abhimanyu-x/Leetcode/tree/main/3992-rearrange-string-to-avoid-character-pair/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
@@ -153,6 +155,7 @@
 | [2149-rearrange-array-elements-by-sign](https://github.com/abhimanyu-x/Leetcode/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2960-count-tested-devices-after-test-operations](https://github.com/abhimanyu-x/Leetcode/tree/main/2960-count-tested-devices-after-test-operations/) | Easy |
 | [3248-snake-in-matrix](https://github.com/abhimanyu-x/Leetcode/tree/main/3248-snake-in-matrix/) | Easy |
+| [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/abhimanyu-x/Leetcode/tree/main/3823-reverse-letters-then-special-characters-in-a-string/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
