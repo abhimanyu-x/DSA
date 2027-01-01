@@ -110,6 +110,7 @@
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/abhimanyu-x/Leetcode/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
 | [2566-maximum-difference-by-remapping-a-digit](https://github.com/abhimanyu-x/Leetcode/tree/main/2566-maximum-difference-by-remapping-a-digit/) | Easy |
 | [3227-vowels-game-in-a-string](https://github.com/abhimanyu-x/Leetcode/tree/main/3227-vowels-game-in-a-string/) | Medium |
+| [3492-maximum-containers-on-a-ship](https://github.com/abhimanyu-x/Leetcode/tree/main/3492-maximum-containers-on-a-ship/) | Easy |
 ## Geometry
 | Problem Name | Difficulty |
 | ------- | ------- |
