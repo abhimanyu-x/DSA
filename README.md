@@ -54,6 +54,7 @@
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0278-first-bad-version](https://github.com/abhimanyu-x/Leetcode/tree/main/0278-first-bad-version/) | Easy |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/abhimanyu-x/Leetcode/tree/main/1305-all-elements-in-two-binary-search-trees/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
@@ -161,4 +162,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3227-vowels-game-in-a-string](https://github.com/abhimanyu-x/Leetcode/tree/main/3227-vowels-game-in-a-string/) | Medium |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/abhimanyu-x/Leetcode/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
