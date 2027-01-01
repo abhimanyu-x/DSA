@@ -110,6 +110,7 @@
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/abhimanyu-x/Leetcode/tree/main/0762-prime-number-of-set-bits-in-binary-representation/) | Easy |
 | [1688-count-of-matches-in-tournament](https://github.com/abhimanyu-x/Leetcode/tree/main/1688-count-of-matches-in-tournament/) | Easy |
 | [1716-calculate-money-in-leetcode-bank](https://github.com/abhimanyu-x/Leetcode/tree/main/1716-calculate-money-in-leetcode-bank/) | Easy |
 | [1828-queries-on-number-of-points-inside-a-circle](https://github.com/abhimanyu-x/Leetcode/tree/main/1828-queries-on-number-of-points-inside-a-circle/) | Medium |
@@ -189,4 +190,12 @@
 | ------- | ------- |
 | [2928-distribute-candies-among-children-i](https://github.com/abhimanyu-x/Leetcode/tree/main/2928-distribute-candies-among-children-i/) | Easy |
 | [2929-distribute-candies-among-children-ii](https://github.com/abhimanyu-x/Leetcode/tree/main/2929-distribute-candies-among-children-ii/) | Medium |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/abhimanyu-x/Leetcode/tree/main/0762-prime-number-of-set-bits-in-binary-representation/) | Easy |
+## Primality Test
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/abhimanyu-x/Leetcode/tree/main/0762-prime-number-of-set-bits-in-binary-representation/) | Easy |
 <!---LeetCode Topics End-->
