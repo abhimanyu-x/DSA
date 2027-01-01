@@ -61,6 +61,7 @@
 | ------- | ------- |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/abhimanyu-x/Leetcode/tree/main/1305-all-elements-in-two-binary-search-trees/) | Medium |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/abhimanyu-x/Leetcode/tree/main/2160-minimum-sum-of-four-digit-number-after-splitting-digits/) | Easy |
+| [2733-neither-minimum-nor-maximum](https://github.com/abhimanyu-x/Leetcode/tree/main/2733-neither-minimum-nor-maximum/) | Easy |
 | [2780-minimum-index-of-a-valid-split](https://github.com/abhimanyu-x/Leetcode/tree/main/2780-minimum-index-of-a-valid-split/) | Medium |
 | [3074-apple-redistribution-into-boxes](https://github.com/abhimanyu-x/Leetcode/tree/main/3074-apple-redistribution-into-boxes/) | Easy |
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/abhimanyu-x/Leetcode/tree/main/3684-maximize-sum-of-at-most-k-distinct-elements/) | Easy |
@@ -77,6 +78,7 @@
 | [2149-rearrange-array-elements-by-sign](https://github.com/abhimanyu-x/Leetcode/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2200-find-all-k-distant-indices-in-an-array](https://github.com/abhimanyu-x/Leetcode/tree/main/2200-find-all-k-distant-indices-in-an-array/) | Easy |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/abhimanyu-x/Leetcode/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
+| [2733-neither-minimum-nor-maximum](https://github.com/abhimanyu-x/Leetcode/tree/main/2733-neither-minimum-nor-maximum/) | Easy |
 | [2780-minimum-index-of-a-valid-split](https://github.com/abhimanyu-x/Leetcode/tree/main/2780-minimum-index-of-a-valid-split/) | Medium |
 | [2960-count-tested-devices-after-test-operations](https://github.com/abhimanyu-x/Leetcode/tree/main/2960-count-tested-devices-after-test-operations/) | Easy |
 | [3074-apple-redistribution-into-boxes](https://github.com/abhimanyu-x/Leetcode/tree/main/3074-apple-redistribution-into-boxes/) | Easy |
