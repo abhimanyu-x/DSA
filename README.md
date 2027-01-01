@@ -47,6 +47,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/abhimanyu-x/Leetcode/tree/main/1305-all-elements-in-two-binary-search-trees/) | Medium |
+| [2236-root-equals-sum-of-children](https://github.com/abhimanyu-x/Leetcode/tree/main/2236-root-equals-sum-of-children/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -70,6 +71,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/abhimanyu-x/Leetcode/tree/main/1305-all-elements-in-two-binary-search-trees/) | Medium |
+| [2236-root-equals-sum-of-children](https://github.com/abhimanyu-x/Leetcode/tree/main/2236-root-equals-sum-of-children/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
