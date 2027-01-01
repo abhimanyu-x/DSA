@@ -84,6 +84,7 @@
 | [2780-minimum-index-of-a-valid-split](https://github.com/abhimanyu-x/Leetcode/tree/main/2780-minimum-index-of-a-valid-split/) | Medium |
 | [2960-count-tested-devices-after-test-operations](https://github.com/abhimanyu-x/Leetcode/tree/main/2960-count-tested-devices-after-test-operations/) | Easy |
 | [3074-apple-redistribution-into-boxes](https://github.com/abhimanyu-x/Leetcode/tree/main/3074-apple-redistribution-into-boxes/) | Easy |
+| [3151-special-array-i](https://github.com/abhimanyu-x/Leetcode/tree/main/3151-special-array-i/) | Easy |
 | [3184-count-pairs-that-form-a-complete-day-i](https://github.com/abhimanyu-x/Leetcode/tree/main/3184-count-pairs-that-form-a-complete-day-i/) | Easy |
 | [3195-find-the-minimum-area-to-cover-all-ones-i](https://github.com/abhimanyu-x/Leetcode/tree/main/3195-find-the-minimum-area-to-cover-all-ones-i/) | Medium |
 | [3248-snake-in-matrix](https://github.com/abhimanyu-x/Leetcode/tree/main/3248-snake-in-matrix/) | Easy |
