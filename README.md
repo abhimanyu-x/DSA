@@ -97,6 +97,7 @@
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/abhimanyu-x/Leetcode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1817-finding-the-users-active-minutes](https://github.com/abhimanyu-x/Leetcode/tree/main/1817-finding-the-users-active-minutes/) | Medium |
 | [2053-kth-distinct-string-in-an-array](https://github.com/abhimanyu-x/Leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2325-decode-the-message](https://github.com/abhimanyu-x/Leetcode/tree/main/2325-decode-the-message/) | Easy |
@@ -137,6 +138,7 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/abhimanyu-x/Leetcode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/abhimanyu-x/Leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2325-decode-the-message](https://github.com/abhimanyu-x/Leetcode/tree/main/2325-decode-the-message/) | Easy |
 | [3227-vowels-game-in-a-string](https://github.com/abhimanyu-x/Leetcode/tree/main/3227-vowels-game-in-a-string/) | Medium |
