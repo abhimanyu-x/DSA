@@ -56,6 +56,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0278-first-bad-version](https://github.com/abhimanyu-x/Leetcode/tree/main/0278-first-bad-version/) | Easy |
+| [0852-peak-index-in-a-mountain-array](https://github.com/abhimanyu-x/Leetcode/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/abhimanyu-x/Leetcode/tree/main/1305-all-elements-in-two-binary-search-trees/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
@@ -75,6 +76,7 @@
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0852-peak-index-in-a-mountain-array](https://github.com/abhimanyu-x/Leetcode/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
 | [1817-finding-the-users-active-minutes](https://github.com/abhimanyu-x/Leetcode/tree/main/1817-finding-the-users-active-minutes/) | Medium |
 | [1828-queries-on-number-of-points-inside-a-circle](https://github.com/abhimanyu-x/Leetcode/tree/main/1828-queries-on-number-of-points-inside-a-circle/) | Medium |
 | [2053-kth-distinct-string-in-an-array](https://github.com/abhimanyu-x/Leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
@@ -198,4 +200,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/abhimanyu-x/Leetcode/tree/main/0762-prime-number-of-set-bits-in-binary-representation/) | Easy |
+## Ternary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0852-peak-index-in-a-mountain-array](https://github.com/abhimanyu-x/Leetcode/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
 <!---LeetCode Topics End-->
