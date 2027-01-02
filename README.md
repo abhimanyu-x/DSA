@@ -139,6 +139,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1796-second-largest-digit-in-a-string](https://github.com/abhimanyu-x/Leetcode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
+| [1945-sum-of-digits-of-string-after-convert](https://github.com/abhimanyu-x/Leetcode/tree/main/1945-sum-of-digits-of-string-after-convert/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/abhimanyu-x/Leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2325-decode-the-message](https://github.com/abhimanyu-x/Leetcode/tree/main/2325-decode-the-message/) | Easy |
 | [3227-vowels-game-in-a-string](https://github.com/abhimanyu-x/Leetcode/tree/main/3227-vowels-game-in-a-string/) | Medium |
@@ -161,6 +162,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1688-count-of-matches-in-tournament](https://github.com/abhimanyu-x/Leetcode/tree/main/1688-count-of-matches-in-tournament/) | Easy |
+| [1945-sum-of-digits-of-string-after-convert](https://github.com/abhimanyu-x/Leetcode/tree/main/1945-sum-of-digits-of-string-after-convert/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/abhimanyu-x/Leetcode/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2960-count-tested-devices-after-test-operations](https://github.com/abhimanyu-x/Leetcode/tree/main/2960-count-tested-devices-after-test-operations/) | Easy |
 | [3248-snake-in-matrix](https://github.com/abhimanyu-x/Leetcode/tree/main/3248-snake-in-matrix/) | Easy |
